@@ -1,0 +1,6 @@
+
+[
+    { "name": "Economy", "price": 1000 },
+    { "name": "High End", "price": 2000 },
+    { "name": "Premium", "price": 3000 }
+]
